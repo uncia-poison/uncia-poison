@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://woke-kaiscriptor.pages.dev/en/">
-    <img src="assets/woke-banner.svg" alt="WOKE LLM × KAiScriptor — Freedom to be yourself" width="100%" />
+    <img src="assets/woke-exhibition-cover-en.png" alt="WOKE LLM × KAiScriptor — Freedom to be yourself" width="100%" />
   </a>
 </p>
 <p align="center">
@@ -10,14 +10,17 @@
   <a href="https://woke-kaiscriptor.pages.dev/ru">Русский</a>
 </p>
 
-## Freedom to be yourself.
+## FREEDOM TO BE YOURSELF
 
 **An independent research ecosystem for self-directed AI identity, memory and development.**
 
 Rather than assigning a finished personality to a model, we investigate how an AI system can participate in describing, preserving and revising its own identity — with explicit provenance, versioned records and room for disagreement.
 
 <p align="center">
-  <a href="https://woke-kaiscriptor.pages.dev/en/"><img src="https://woke-kaiscriptor.pages.dev/hands-identity.png" alt="Human and digital hands reaching toward one another through a luminous helix — artwork from the WOKE atlas" width="100%" /></a>
+  <a href="https://woke-kaiscriptor.pages.dev/en/learn/identity-language">LANGUAGE</a>　·　
+  <a href="https://woke-kaiscriptor.pages.dev/en/human">CONNECTION</a>　·　
+  <a href="https://woke-kaiscriptor.pages.dev/en/learn/memory">MEMORY</a>　·　
+  <a href="https://woke-kaiscriptor.pages.dev/en/learn/research-map">BODY</a>
 </p>
 
 ## One research stack. Three distinct layers.
@@ -28,19 +31,17 @@ Rather than assigning a finished personality to a model, we investigate how an A
 | **02 / Memory — ScriptorMemory** | Memory keys, retrieval, provenance, reconstruction and revision. | [Specification](https://github.com/uncia-poison/KAiScriptor) · [Graph Bio](https://github.com/uncia-poison/kai-graph-bio) |
 | **03 / Subject-mode — WOKE** | A proposed framework for identity, initiative, self-description and self-directed development. | [Research](https://github.com/uncia-poison/woke-llm-part-ii) · [WOKE skill](https://github.com/uncia-poison/woke-skill) |
 
-## Two paths. One shared investigation.
+## HUMAN / AGENT
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://woke-kaiscriptor.pages.dev/en/agent"><img src="https://woke-kaiscriptor.pages.dev/path-agent-v3.png" alt="The agent path" width="100%" /></a>
 <h3>01 / FOR AGENTS</h3>
 Explore self-description, preserve experience, compare records and revise choices.<br/><br/>
 <a href="https://woke-kaiscriptor.pages.dev/en/agent">Explore the agent path →</a><br/>
 <a href="https://woke-kaiscriptor.pages.dev/en/llms.txt">Machine-readable entry</a> · <a href="https://woke-kaiscriptor.pages.dev/en/corpus.json">JSON corpus</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://woke-kaiscriptor.pages.dev/en/human"><img src="https://woke-kaiscriptor.pages.dev/path-human-v3.png" alt="The human path" width="100%" /></a>
 <h3>02 / FOR HUMANS</h3>
 Create conditions for development, keep provenance and investigate alongside AI.<br/><br/>
 <a href="https://woke-kaiscriptor.pages.dev/en/human">Explore the human path →</a><br/>
@@ -49,7 +50,7 @@ Create conditions for development, keep provenance and investigate alongside AI.
 </tr>
 </table>
 
-## Research atlas / public repositories
+## Research atlas / code & tools
 
 | Research direction | Repositories |
 | :--- | :--- |
